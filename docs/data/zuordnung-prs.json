@@ -1,62 +1,5 @@
 {
   "prs": {
-    "427": {
-      "titleHash": "29d2c2aa",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
-      "pairs": {}
-    },
-    "429": {
-      "titleHash": "de2fbb4f",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
-      "pairs": {
-        "2": {
-          "sicherheit": 0.8,
-          "begruendung": "Die KW-Abdeckung pro Organisation ('alle N Wochen') setzt das Intervall für die TN-Dokumentation als Org-Setting um.",
-          "accepted": true
-        },
-        "9": {
-          "sicherheit": 0.85,
-          "begruendung": "Führt eigene Gesprächs-Templates pro Organisation für die TN-Dokumentation ein.",
-          "accepted": true
-        },
-        "11": {
-          "sicherheit": 0.45,
-          "begruendung": "Das Mentoring-Reporting wird zu einem anpassbaren Standard-Template und damit generalisiert.",
-          "accepted": false
-        }
-      }
-    },
-    "430": {
-      "titleHash": "dffc25c7",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.6,
-          "begruendung": "Einstellbare Job-Pool-Filter verbessern die Stellenauswahl in Angeboten.",
-          "accepted": true
-        },
-        "19": {
-          "sicherheit": 0.35,
-          "begruendung": "Die Filter für den aus Stellenquellen gespeisten Job-Pool berühren den Stellenmarkt-Bereich.",
-          "accepted": false
-        }
-      }
-    },
-    "431": {
-      "titleHash": "8207789d",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.6,
-          "begruendung": "Mit der manuellen Kursdauer pro Zertifizierung zeigen Angebote die korrekte Dauer.",
-          "accepted": true
-        }
-      }
-    },
     "432": {
       "titleHash": "0ca34caa",
       "issuesKey": "84b7bc505ecb",
@@ -611,6 +554,42 @@
       "titleHash": "4a4f3a7b",
       "issuesKey": "84b7bc505ecb",
       "updatedAt": "2026-11-22T04:34:54.153Z",
+      "pairs": {}
+    },
+    "521": {
+      "titleHash": "7f1d3b23",
+      "issuesKey": "84b7bc505ecb",
+      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "pairs": {}
+    },
+    "524": {
+      "titleHash": "bb4b322b",
+      "issuesKey": "84b7bc505ecb",
+      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "pairs": {}
+    },
+    "525": {
+      "titleHash": "48ccddae",
+      "issuesKey": "84b7bc505ecb",
+      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "pairs": {}
+    },
+    "526": {
+      "titleHash": "b4f1cc7a",
+      "issuesKey": "84b7bc505ecb",
+      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "pairs": {
+        "17": {
+          "sicherheit": 0.6,
+          "begruendung": "Der Fix ermöglicht den Import des DBA-Curriculums in die Zertifizierung und unterstützt damit die DBA-Kursmigration.",
+          "accepted": true
+        }
+      }
+    },
+    "527": {
+      "titleHash": "6947a0a6",
+      "issuesKey": "84b7bc505ecb",
+      "updatedAt": "2026-11-25T04:34:50.333Z",
       "pairs": {}
     }
   },

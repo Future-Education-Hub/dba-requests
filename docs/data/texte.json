@@ -1676,5 +1676,11 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-11-20T04:35:41.261Z",
     "pr": 510
+  },
+  "pr:fba6c21903fdbd2444d9": {
+    "text": "Beim Import eines Curriculums lassen sich die Module jetzt bestehenden Modulen der Zertifizierung zuordnen, auch bei abweichenden Stunden, statt doppelt angelegt zu werden.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-11-25T04:34:51.960Z",
+    "pr": 526
   }
 }

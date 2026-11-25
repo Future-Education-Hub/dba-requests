@@ -2,9 +2,9 @@
   "pairs": {
     "sales-call-to-offer-speed#18": {
       "sicherheit": 0.9,
-      "begruendung": "Zielt direkt auf die Verkürzung vom Call zum Angebot.",
+      "begruendung": "Zielt ausdrücklich auf Call → Angebot in höchstens 3 Minuten.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "sales-offer-refinements#18": {
@@ -15,17 +15,17 @@
       "accepted": true
     },
     "curriculum-import#17": {
-      "sicherheit": 0.5,
-      "begruendung": "Der Curriculum-Import mit Material ist Grundlage für die Migration bestehender Kurse.",
+      "sicherheit": 0.6,
+      "begruendung": "Der Curriculum-Import mit Material ist das Werkzeug für die Kursmigration.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "curriculum-day-bundle#17": {
-      "sicherheit": 0.45,
-      "begruendung": "Erweitert den Import um Tagesbündel, die für die Kursmigration benötigt werden.",
+      "sicherheit": 0.5,
+      "begruendung": "Erweitert den Import um Tagesstrukturen für migrierte Kurse.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-11-19T04:34:59.249Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "curriculum-import-generation#17": {
@@ -37,23 +37,23 @@
     },
     "batch-mode#13": {
       "sicherheit": 0.9,
-      "begruendung": "Setzt die Batch-Logik grundlegend um.",
+      "begruendung": "Setzt die Batch-Logik mit Plan, Freigabe und Sessions um.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "batch-mode#3": {
       "sicherheit": 0.7,
       "begruendung": "Enthält Incident-Detektoren für den Batch.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "batch-mode#7": {
       "sicherheit": 0.5,
-      "begruendung": "Erfasst die Live-Anwesenheit je Session und je Lehrkraft-Intervall im Batch.",
+      "begruendung": "Erfasst Anwesenheit in Live-Sessions aus Slots je Veranstaltung.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "attendance#7": {
@@ -106,17 +106,17 @@
       "accepted": false
     },
     "stellenmarkt-betrieb#19": {
-      "sicherheit": 0.7,
-      "begruendung": "Zentralisiert den Crawler-Betrieb (Fastfill zentral) für den Stellenmarkt.",
+      "sicherheit": 0.6,
+      "begruendung": "Zentralisiert den Crawler-Betrieb (Fastfill zentral, Org-Trennung) als Teil der Neuausrichtung.",
       "firstSeen": "2026-10-07T09:17:01.832Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "job-market-overhaul#19": {
-      "sicherheit": 0.85,
-      "begruendung": "Setzt den Stellenmarkt-Umbau mit Ingest, Datenmodell und Analyse um.",
+      "sicherheit": 0.7,
+      "begruendung": "Setzt den Stellenmarkt-Umbau mit neuem Datenmodell, Ingest und Analyse um.",
       "firstSeen": "2026-10-07T09:17:01.832Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "fastfill-job-source#19": {
@@ -148,31 +148,31 @@
       "accepted": false
     },
     "org-conversation-templates#9": {
-      "sicherheit": 0.85,
-      "begruendung": "Setzt Gesprächs-Templates für die TN-Dokumentation um.",
+      "sicherheit": 0.9,
+      "begruendung": "Liefert org-eigene Gesprächs-Templates für die TN-Dokumentation.",
       "firstSeen": "2026-10-13T04:49:14.597Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "org-conversation-templates#2": {
-      "sicherheit": 0.8,
-      "begruendung": "Macht die KW-Abdeckung der Dokumentation pro Organisation einstellbar.",
+      "sicherheit": 0.85,
+      "begruendung": "Liefert eine pro Organisation einstellbare KW-Abdeckung für die Dokumentation.",
       "firstSeen": "2026-10-13T04:49:14.597Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "org-conversation-templates#11": {
-      "sicherheit": 0.45,
-      "begruendung": "Ermöglicht Mentoring-Sessions über org-eigene Gesprächs-Templates.",
+      "sicherheit": 0.5,
+      "begruendung": "Stellt Mentoring-Sessions auf ein Reporting über org-eigene Templates um.",
       "firstSeen": "2026-10-13T04:49:14.597Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": false
     },
     "workflow-tn-dokumentation#9": {
       "sicherheit": 0.5,
-      "begruendung": "Ergänzt den Feldtyp „Dokumentation nach Template“.",
+      "begruendung": "Bringt den Feldtyp „Dokumentation nach Template“ in die TN-Akte.",
       "firstSeen": "2026-10-16T04:42:20.758Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": false
     },
     "batch-mode#8": {
@@ -197,17 +197,17 @@
       "accepted": false
     },
     "batch-mode-feedback#13": {
-      "sicherheit": 0.75,
+      "sicherheit": 0.8,
       "begruendung": "Verfeinert die Batch-Logik in einer Feedback-Runde.",
       "firstSeen": "2026-10-29T04:36:39.880Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "batch-mode-feedback#3": {
-      "sicherheit": 0.55,
+      "sicherheit": 0.6,
       "begruendung": "Erweitert die Incident-Detektoren im Batch.",
       "firstSeen": "2026-10-29T04:36:39.880Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "batch-mode-feedback#6": {
@@ -219,51 +219,51 @@
     },
     "batch-mode-feedback#4": {
       "sicherheit": 0.6,
-      "begruendung": "Bildet mit den zwei Tageswerten Tage mit Vorlesung und Praxisteil ab.",
+      "begruendung": "Führt zwei Tageswerte für Tage mit mehreren Veranstaltungsarten ein.",
       "firstSeen": "2026-10-29T04:36:39.880Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "batch-mode#22": {
-      "sicherheit": 0.5,
-      "begruendung": "Liefert Batch-Übersicht und Zeitleiste für den Batch-Plan.",
+      "sicherheit": 0.55,
+      "begruendung": "Liefert Batch-Übersicht und Zeitleiste in Batch- und Personenansicht über den Plan.",
       "firstSeen": "2026-11-03T04:35:22.253Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "tn-onboarding#21": {
       "sicherheit": 0.45,
-      "begruendung": "Der Einladungs-Step mit Vorlage deckt die Willkommens-Mail für neue Teilnehmer teilweise ab.",
+      "begruendung": "Der Einladungs-Step mit Mailvorlage deckt die Willkommens-Mail für neue Teilnehmer teilweise ab.",
       "firstSeen": "2026-11-03T04:35:22.253Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": false
     },
     "attendance-excuses-rework#24": {
       "sicherheit": 0.9,
       "begruendung": "Enthält den Schritt „Abgaben im Batch: versäumt, entschuldigt“ samt Detektor.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "attendance-excuses-rework#8": {
       "sicherheit": 0.9,
-      "begruendung": "Behandelt die rückwirkende Selbstmeldung und das Nachreichen von Nachweisen.",
+      "begruendung": "Ermöglicht rückwirkende Selbstmeldung mit Nachreichfrist und Nachweis.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "attendance-excuses-rework#6": {
-      "sicherheit": 0.85,
-      "begruendung": "Setzt die Erfassung von Teilabwesenheiten um.",
+      "sicherheit": 0.8,
+      "begruendung": "Setzt Teilabwesenheit mit Uhrzeit und einheitlichem Nenner um.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "attendance-excuses-rework#5": {
       "sicherheit": 0.8,
       "begruendung": "Führt einen Nachweis-Status für Entschuldigungen ein.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "consolidated-mode#13": {
@@ -291,7 +291,7 @@
       "sicherheit": 0.95,
       "begruendung": "Setzt Kalender-Trigger für Automationen direkt um.",
       "firstSeen": "2026-11-19T04:34:59.249Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     },
     "batch-mode-feedback#7": {
@@ -302,13 +302,13 @@
       "accepted": false
     },
     "survey-analytics#12": {
-      "sicherheit": 0.9,
+      "sicherheit": 0.95,
       "begruendung": "Liefert die Umfrage-Auswertung mit Batch-Vergleich.",
       "firstSeen": "2026-11-20T04:35:04.174Z",
-      "lastSeen": "2026-11-24T04:35:04.192Z",
+      "lastSeen": "2026-11-25T04:34:37.987Z",
       "accepted": true
     }
   },
-  "lastInputKey": "3555c8dac898583e16c6",
-  "lastRun": "2026-11-24T04:35:04.192Z"
+  "lastInputKey": "b9af87d904a8488ea0a0",
+  "lastRun": "2026-11-25T04:34:37.987Z"
 }
