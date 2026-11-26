@@ -1682,5 +1682,11 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-11-25T04:34:51.960Z",
     "pr": 526
+  },
+  "pr:16003edb8908d685c5b9": {
+    "text": "Im Vertrieb lässt sich jetzt je Zertifizierung festlegen, welche Module in neuen Angeboten vorausgewählt sind, statt dass immer alle angehakt werden.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-11-26T04:35:56.877Z",
+    "pr": 482
   }
 }

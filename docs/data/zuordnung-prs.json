@@ -2,20 +2,20 @@
   "prs": {
     "432": {
       "titleHash": "0ca34caa",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.75,
-          "begruendung": "Verbessert die Angebotsqualität mit vollständigen Begründungen, automatischen Job-Picks, korrekter Anrede und korrekter Quelle.",
+          "sicherheit": 0.6,
+          "begruendung": "Automatische Job-Picks, korrekte Anrede und vollständige Begründungen beschleunigen und verbessern Angebote.",
           "accepted": true
         }
       }
     },
     "433": {
       "titleHash": "0a6984ba",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "9": {
           "sicherheit": 0.5,
@@ -26,140 +26,152 @@
     },
     "435": {
       "titleHash": "0831b910",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "436": {
       "titleHash": "90b83f19",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "437": {
       "titleHash": "5081a8c7",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:25.943Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.6,
-          "begruendung": "Behebt den fehlenden Maßnahmebeginn im Angebot und fehlende Seller-Rechte im Angebots-Wizard.",
-          "accepted": true
+          "sicherheit": 0.35,
+          "begruendung": "Behebt fehlenden Maßnahmebeginn und Schreibrechte im Angebots-Wizard.",
+          "accepted": false
         }
       }
     },
     "438": {
       "titleHash": "c29e637f",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "439": {
       "titleHash": "3e33784f",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.5,
-          "begruendung": "Die Änderung verbessert Angebotstexte (Anrede pro Träger) und belegt die hochgeladene Vorlage vor, was Qualität und Erstellungszeit der Angebote betrifft.",
+          "sicherheit": 0.45,
+          "begruendung": "Trägerspezifische Anrede und vorbelegte Vorlage verbessern die Angebotserstellung.",
           "accepted": false
         }
       }
     },
     "440": {
       "titleHash": "e34628c8",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "441": {
       "titleHash": "015bc3b9",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "442": {
       "titleHash": "d8d37917",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "443": {
       "titleHash": "7ee1c8de",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
-      "pairs": {}
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
+      "pairs": {
+        "18": {
+          "sicherheit": 0.35,
+          "begruendung": "Zeigt Prüfungen und Zertifikate je Modul im Angebot und erhöht die Angebotsqualität.",
+          "accepted": false
+        }
+      }
     },
     "444": {
       "titleHash": "6dc98a71",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
-      "pairs": {}
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
+      "pairs": {
+        "18": {
+          "sicherheit": 0.3,
+          "begruendung": "Dedupliziert Stellen im Job-Pool für Angebote und verbessert deren Qualität.",
+          "accepted": false
+        }
+      }
     },
     "445": {
       "titleHash": "4cfe3a80",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "446": {
       "titleHash": "5306c4c0",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.45,
-          "begruendung": "Verbessert die Qualität der KI-generierten Angebotstexte.",
+          "sicherheit": 0.6,
+          "begruendung": "Behebt, dass neu generierte KI-Texte nicht im Angebot ankamen, und verbessert so die Angebotsqualität.",
           "accepted": true
         }
       }
     },
     "447": {
       "titleHash": "fd6594cf",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "448": {
       "titleHash": "ad7f9cec",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "449": {
       "titleHash": "7182fb0b",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "451": {
       "titleHash": "3458ced3",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "9": {
           "sicherheit": 0.35,
-          "begruendung": "Behebt einen Ladefehler bei vorlagenbasierten Einträgen der TN-Dokumentation.",
+          "begruendung": "Behebt einen Ladefehler bei Template-basierten Dokumentationseinträgen in der TN-Akte.",
           "accepted": false
         }
       }
     },
     "452": {
       "titleHash": "e8502b20",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "453": {
       "titleHash": "38f91f90",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "454": {
       "titleHash": "a1b39b99",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "6": {
           "sicherheit": 0.4,
@@ -175,27 +187,32 @@
           "sicherheit": 0.9,
           "begruendung": "Führt den Batch-Modus mit Kohorten, Kursplan und Anwesenheit ein und setzt damit die Batch-Logik um.",
           "accepted": true
+        },
+        "27": {
+          "sicherheit": 0.4,
+          "begruendung": "Der Kursplan enthält Puffer-, Ausfall- und Streichungstage, was die Planung an Puffertagen teilweise abdeckt.",
+          "accepted": false
         }
       }
     },
     "455": {
       "titleHash": "9573c062",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {
         "6": {
           "sicherheit": 0.4,
-          "begruendung": "Führt getrennte Tageswerte und den Zustand „teilweise anwesend“ ein, was Teilabwesenheiten teilweise abbildet.",
+          "begruendung": "Führt den Zustand 'teilweise anwesend' ein, der Teilabwesenheiten abbildet.",
           "accepted": false
         },
         "8": {
-          "sicherheit": 0.4,
-          "begruendung": "Batch-Mitglieder können Abwesenheiten selbst melden, auch für einen Zeitraum.",
+          "sicherheit": 0.35,
+          "begruendung": "Selbstmeldung von Abwesenheiten durch Batch-Mitglieder betrifft das Nachreichen von Entschuldigungen.",
           "accepted": false
         },
         "13": {
-          "sicherheit": 0.85,
-          "begruendung": "Erste Feedback-Runde zum Batch-Modus, die die Batch-Logik erweitert.",
+          "sicherheit": 0.8,
+          "begruendung": "Feedback-Runde zum Batch-Modus erweitert die Batch-Logik um Tageswerte, Selbstmeldung und Zusatz-Units.",
           "accepted": true
         },
         "24": {
@@ -207,18 +224,18 @@
     },
     "456": {
       "titleHash": "acd01b24",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:54.181Z",
       "pairs": {}
     },
     "457": {
       "titleHash": "000a14f6",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "13": {
-          "sicherheit": 0.6,
-          "begruendung": "Behebt einen Fehler im Batch-Modus: Er lässt sich bei laufendem Batch nicht mehr ausschalten.",
+          "sicherheit": 0.4,
+          "begruendung": "Sichert die Batch-Logik ab, indem der Batch-Modus bei laufendem Batch nicht ausgeschaltet werden kann.",
           "accepted": true
         },
         "18": {
@@ -230,26 +247,26 @@
     },
     "458": {
       "titleHash": "8f054c50",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "461": {
       "titleHash": "4274a3ab",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "465": {
       "titleHash": "cb1d241b",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "467": {
       "titleHash": "34f9642b",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "17": {
           "sicherheit": 0.4,
@@ -260,44 +277,44 @@
     },
     "468": {
       "titleHash": "8b2f81e9",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.35,
-          "begruendung": "Behebt Fehler in Angebotsinhalten (Kurzprofil, Kompetenzmatrix) und verbessert so die Angebotsqualität.",
+          "sicherheit": 0.4,
+          "begruendung": "Behebt Fehler, die Angebote ohne Call unvollständig oder falsch machten.",
           "accepted": false
         }
       }
     },
     "470": {
       "titleHash": "e633b1b8",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "472": {
       "titleHash": "a9d2f687",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:12.833Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "475": {
       "titleHash": "146157b3",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "476": {
       "titleHash": "63e6a2dd",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "479": {
       "titleHash": "bb299944",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "13": {
           "sicherheit": 0.4,
@@ -308,279 +325,279 @@
     },
     "480": {
       "titleHash": "2f89ccef",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.4,
-          "begruendung": "Schnell- und Individualauswahl der Jobs im Angebots-Wizard verbessert Qualität und Geschwindigkeit der Angebote.",
+          "sicherheit": 0.5,
+          "begruendung": "Die Schnell- und Individualauswahl von Jobs verbessert Tempo und Qualität der Angebote.",
           "accepted": false
         }
       }
     },
     "481": {
       "titleHash": "a042031a",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "482": {
       "titleHash": "9f23ad3e",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.45,
-          "begruendung": "Die Standard-Modulauswahl je Zertifizierung verkürzt das Erstellen von Angeboten.",
-          "accepted": false
+          "sicherheit": 0.6,
+          "begruendung": "Eine Standard-Modulauswahl je Zertifizierung verkürzt die Angebotserstellung.",
+          "accepted": true
         }
       }
     },
     "483": {
       "titleHash": "eaca4c3c",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "484": {
       "titleHash": "973c20a9",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "485": {
       "titleHash": "e449a06b",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "18": {
           "sicherheit": 0.45,
-          "begruendung": "Die Stellen-Karten im Angebot werden für alle Orgas inklusive DBA qualitativ verbessert.",
+          "begruendung": "Die Stellenanzeige im Angebot wird auf relevante Skills fokussiert, was die Angebotsqualität erhöht.",
           "accepted": true
         }
       }
     },
     "486": {
       "titleHash": "8aba1cbe",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "487": {
       "titleHash": "2b75aa2f",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "488": {
       "titleHash": "e27e2088",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {
         "6": {
-          "sicherheit": 0.55,
-          "begruendung": "Führt Teilabwesenheiten als Zeiträume mit Uhrzeit ein, eine Grundlage für prozentuale Teilabwesenheit.",
+          "sicherheit": 0.5,
+          "begruendung": "Führt Teilabwesenheiten als Zeiträume mit Markierung ein, was die Anforderung teilweise umsetzt.",
           "accepted": true
         },
         "8": {
           "sicherheit": 0.8,
-          "begruendung": "Teilnehmer können Entschuldigungen innerhalb einer Organisations-Frist rückwirkend melden, also nachreichen.",
+          "begruendung": "Teilnehmer können Entschuldigungen innerhalb einer Frist auch rückwirkend melden.",
           "accepted": true
         },
         "24": {
           "sicherheit": 0.9,
-          "begruendung": "Versäumte Abgaben an entschuldigten Tagen werden im Batch getrennt als „versäumt, entschuldigt“ geführt.",
+          "begruendung": "Versäumte Abgaben an entschuldigten Tagen werden im Batch als „versäumt, entschuldigt“ getrennt geführt.",
           "accepted": true
         }
       }
     },
     "490": {
       "titleHash": "010fbacd",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "491": {
       "titleHash": "1ffd80a5",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "492": {
       "titleHash": "ee3e6922",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "495": {
       "titleHash": "244aab0b",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "496": {
       "titleHash": "4e2de23d",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:38.950Z",
       "pairs": {}
     },
     "497": {
       "titleHash": "18e3d15c",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.5,
-          "begruendung": "Mehrere Verbesserungen an Angebotsinhalten und ein Bearbeitungsmodus erhöhen Qualität und Tempo der Angebote.",
-          "accepted": true
+          "sicherheit": 0.35,
+          "begruendung": "Die Feedback-Runde zum Sales-Angebot soll dessen Qualität erhöhen; der Bezug zum DBA-Ticket ist aber unsicher.",
+          "accepted": false
         }
       }
     },
     "498": {
       "titleHash": "aa615348",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "499": {
       "titleHash": "d77e680c",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "500": {
       "titleHash": "14aaf2f4",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "503": {
       "titleHash": "937fe724",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "504": {
       "titleHash": "ac41653e",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "505": {
       "titleHash": "7fc01c52",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-18T04:35:00.783Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "506": {
       "titleHash": "4eb43be1",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-19T04:35:24.922Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {
         "26": {
-          "sicherheit": 0.97,
-          "begruendung": "Der PR setzt Kalender-Trigger (Wochentag, Tag im Monat, Uhrzeit) für Automationen um und verweist ausdrücklich auf dba-requests#26.",
+          "sicherheit": 0.95,
+          "begruendung": "Die Kalender-Trigger für Automationen (Wochentag, Tag im Monat, Uhrzeit) setzen dba-requests#26 um, das ausdrücklich verlinkt ist.",
           "accepted": true
         }
       }
     },
     "508": {
       "titleHash": "5ba2aaae",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-19T04:35:24.922Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "509": {
       "titleHash": "3eb5b3f5",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-19T04:35:24.922Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "510": {
       "titleHash": "bc02068f",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-20T04:35:39.502Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {
         "12": {
-          "sicherheit": 0.97,
-          "begruendung": "Die Umfrage-Auswertung mit Batch-Vergleich setzt die geforderte Batch-Auswertung um, und der PR verweist ausdrücklich auf dba-requests#12.",
+          "sicherheit": 0.95,
+          "begruendung": "Die Umfrage-Auswertung bringt einen Batch-Vergleich und nennt dba-requests#12 ausdrücklich.",
           "accepted": true
         }
       }
     },
     "511": {
       "titleHash": "07b9601c",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-20T04:35:39.502Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "512": {
       "titleHash": "00b8a318",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-20T04:35:39.502Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "513": {
       "titleHash": "12131abe",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-20T04:35:39.502Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "514": {
       "titleHash": "8a4e4831",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-21T04:34:56.768Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "515": {
       "titleHash": "8329212c",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-21T04:34:56.768Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "516": {
       "titleHash": "ff8f3525",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-22T04:34:54.153Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "517": {
       "titleHash": "1e3b5057",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-22T04:34:54.153Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "518": {
       "titleHash": "4a4f3a7b",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-22T04:34:54.153Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "521": {
       "titleHash": "7f1d3b23",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "524": {
       "titleHash": "bb4b322b",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "525": {
       "titleHash": "48ccddae",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     },
     "526": {
       "titleHash": "b4f1cc7a",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {
         "17": {
-          "sicherheit": 0.6,
+          "sicherheit": 0.55,
           "begruendung": "Der Fix ermöglicht den Import des DBA-Curriculums in die Zertifizierung und unterstützt damit die DBA-Kursmigration.",
           "accepted": true
         }
@@ -588,10 +605,16 @@
     },
     "527": {
       "titleHash": "6947a0a6",
-      "issuesKey": "84b7bc505ecb",
-      "updatedAt": "2026-11-25T04:34:50.333Z",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
+      "pairs": {}
+    },
+    "528": {
+      "titleHash": "f0c85550",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-26T04:35:27.463Z",
       "pairs": {}
     }
   },
-  "issuesKey": "84b7bc505ecb"
+  "issuesKey": "a7395c16835e"
 }
