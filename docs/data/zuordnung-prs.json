@@ -1,29 +1,5 @@
 {
   "prs": {
-    "432": {
-      "titleHash": "0ca34caa",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.6,
-          "begruendung": "Automatische Job-Picks, korrekte Anrede und vollständige Begründungen beschleunigen und verbessern Angebote.",
-          "accepted": true
-        }
-      }
-    },
-    "433": {
-      "titleHash": "0a6984ba",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "9": {
-          "sicherheit": 0.5,
-          "begruendung": "Ermöglicht Gesprächsdokumentation nach Templates direkt aus Workflows in der TN-Akte.",
-          "accepted": false
-        }
-      }
-    },
     "435": {
       "titleHash": "0831b910",
       "issuesKey": "a7395c16835e",
@@ -613,6 +589,30 @@
       "titleHash": "f0c85550",
       "issuesKey": "a7395c16835e",
       "updatedAt": "2026-11-26T04:35:27.463Z",
+      "pairs": {}
+    },
+    "532": {
+      "titleHash": "8b2b4e4c",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-27T04:35:10.973Z",
+      "pairs": {}
+    },
+    "533": {
+      "titleHash": "3843bab3",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-27T04:35:10.973Z",
+      "pairs": {}
+    },
+    "534": {
+      "titleHash": "ac380ab5",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-27T04:35:10.973Z",
+      "pairs": {}
+    },
+    "535": {
+      "titleHash": "c1b68ad9",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-11-27T04:35:10.973Z",
       "pairs": {}
     }
   },
