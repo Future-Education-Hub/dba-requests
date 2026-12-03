@@ -1,101 +1,5 @@
 {
   "prs": {
-    "436": {
-      "titleHash": "90b83f19",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "437": {
-      "titleHash": "5081a8c7",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.35,
-          "begruendung": "Behebt fehlenden Maßnahmebeginn und Schreibrechte im Angebots-Wizard.",
-          "accepted": false
-        }
-      }
-    },
-    "438": {
-      "titleHash": "c29e637f",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "439": {
-      "titleHash": "3e33784f",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.45,
-          "begruendung": "Trägerspezifische Anrede und vorbelegte Vorlage verbessern die Angebotserstellung.",
-          "accepted": false
-        }
-      }
-    },
-    "440": {
-      "titleHash": "e34628c8",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "441": {
-      "titleHash": "015bc3b9",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "442": {
-      "titleHash": "d8d37917",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "443": {
-      "titleHash": "7ee1c8de",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.35,
-          "begruendung": "Zeigt Prüfungen und Zertifikate je Modul im Angebot und erhöht die Angebotsqualität.",
-          "accepted": false
-        }
-      }
-    },
-    "444": {
-      "titleHash": "6dc98a71",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.3,
-          "begruendung": "Dedupliziert Stellen im Job-Pool für Angebote und verbessert deren Qualität.",
-          "accepted": false
-        }
-      }
-    },
-    "445": {
-      "titleHash": "4cfe3a80",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "446": {
-      "titleHash": "5306c4c0",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.6,
-          "begruendung": "Behebt, dass neu generierte KI-Texte nicht im Angebot ankamen, und verbessert so die Angebotsqualität.",
-          "accepted": true
-        }
-      }
-    },
     "447": {
       "titleHash": "fd6594cf",
       "issuesKey": "a7395c16835e",
@@ -644,6 +548,48 @@
       "issuesKey": "a7395c16835e",
       "updatedAt": "2026-12-01T04:43:42.602Z",
       "pairs": {}
+    },
+    "542": {
+      "titleHash": "e72e1c97",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-03T04:43:50.963Z",
+      "pairs": {}
+    },
+    "543": {
+      "titleHash": "c624d2a5",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-03T04:43:50.963Z",
+      "pairs": {}
+    },
+    "544": {
+      "titleHash": "d661bfe6",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-03T04:43:50.963Z",
+      "pairs": {}
+    },
+    "545": {
+      "titleHash": "08c1ce5f",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-03T04:43:50.963Z",
+      "pairs": {
+        "27": {
+          "sicherheit": 0.97,
+          "begruendung": "Die Änderung setzt Unterrichtseinheiten an Puffer- und Wiederholungstagen im Batch-Plan um und verweist ausdrücklich auf dba-requests#27.",
+          "accepted": true
+        }
+      }
+    },
+    "546": {
+      "titleHash": "b8b98bf4",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-03T04:43:50.963Z",
+      "pairs": {
+        "13": {
+          "sicherheit": 0.6,
+          "begruendung": "Sie behebt einen Fehler in der Batch-Logik, bei dem Batch-Änderungen die individuellen Start- und Enddaten von Nachrückern und Mitgliedern mit kürzerer Bewilligung überschrieben.",
+          "accepted": true
+        }
+      }
     }
   },
   "issuesKey": "a7395c16835e"

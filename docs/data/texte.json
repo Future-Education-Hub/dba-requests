@@ -1688,5 +1688,73 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-11-26T04:35:56.877Z",
     "pr": 482
+  },
+  "fd32dc9b35240ba38df3": {
+    "text": "Puffertage erhalten künftig automatisch die übliche Zahl an Unterrichtseinheiten Ihrer Einrichtung, auch bereits geplante Puffertage in bestehenden Kursen.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:28.640Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 1
+  },
+  "747d5795a696362517ec": {
+    "text": "Beim Planen eines neuen Durchgangs zeigt der Vorschlag nun auch für Puffer- und Wiederholungstage die Unterrichtseinheiten, die Sie beim Anlegen anpassen können.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:29.677Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 2
+  },
+  "fba68752141ff5c57137": {
+    "text": "Im laufenden Plan lassen sich Unterrichtseinheiten an Puffertagen ändern, sie wandern bei Planänderungen mit und jede Änderung wird festgehalten.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:33.682Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 3
+  },
+  "b206093dce2603e52837": {
+    "text": "Plan und Assistent zeigen nun die Unterrichtseinheiten für Inhalte und Puffertage im Vergleich zum Umfang der Module und der gesamten Zertifizierung.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:38.438Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 4
+  },
+  "97da8d91915d5941bb0a": {
+    "text": "Beim Anlegen eines neuen Kurses lassen sich jetzt Unterrichtseinheiten für Puffer- und Wiederholungstage eintragen, und die Übersicht zeigt, ob der Umfang passt.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:39.886Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 5
+  },
+  "619b90eb0ad0182a8e51": {
+    "text": "Im laufenden Kursplan sehen Planverantwortliche die Unterrichtseinheiten je Puffertag, können sie anpassen und erkennen vor jeder Änderung die Wirkung auf die Gesamtstunden.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:41.014Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 6
+  },
+  "ecbdb2e3a1eff12ce342": {
+    "text": "Puffer- und Wiederholungstage mit Unterrichtseinheiten und Pflichttermin erscheinen jetzt wie normale Kurstage in den Anwesenheitslisten und zählen in deren Summen.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:42.277Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 7
+  },
+  "ac67ffb5adb27da98cc1": {
+    "text": "Das Team sichert die Qualität des Vorhabens ab, damit Unterrichtseinheiten an Puffer- und Wiederholungstagen überall korrekt berechnet und angezeigt werden.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:43.485Z",
+    "slug": "batch-buffer-day-ue",
+    "phase": 8
+  },
+  "pr:641f85767ca631f2b8dd": {
+    "text": "Wenn sich der Lernpfad einer Gruppe ändert, behalten nachgerückte Teilnehmende ihren eigenen Beginn und solche mit kürzerer Bewilligung ihr eigenes Ende.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:54.522Z",
+    "pr": 546
+  },
+  "pr:e16e0ec240632ea99213": {
+    "text": "Puffer- und Wiederholungstage zählen jetzt mit eigenen Unterrichtseinheiten zur Gesamtsumme des Kurses und erscheinen auf den Anwesenheitslisten.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-03T04:43:57.025Z",
+    "pr": 545
   }
 }
