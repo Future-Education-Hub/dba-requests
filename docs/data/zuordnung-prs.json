@@ -1,23 +1,5 @@
 {
   "prs": {
-    "447": {
-      "titleHash": "fd6594cf",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "448": {
-      "titleHash": "ad7f9cec",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
-    "449": {
-      "titleHash": "7182fb0b",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {}
-    },
     "451": {
       "titleHash": "3458ced3",
       "issuesKey": "a7395c16835e",
@@ -590,6 +572,59 @@
           "accepted": true
         }
       }
+    },
+    "547": {
+      "titleHash": "019af106",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-04T04:36:06.525Z",
+      "pairs": {
+        "12": {
+          "sicherheit": 0.35,
+          "begruendung": "Ergänzt in der konsolidierten Batch-Sicht einen Reiter für Umfragen, was einer Batch-Auswertung von Umfragen teilweise entsprechen könnte.",
+          "accepted": false
+        }
+      }
+    },
+    "548": {
+      "titleHash": "e649c7f8",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-04T04:36:06.525Z",
+      "pairs": {}
+    },
+    "549": {
+      "titleHash": "6e43eea1",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-04T04:36:06.525Z",
+      "pairs": {
+        "21": {
+          "sicherheit": 0.97,
+          "begruendung": "Setzt die Willkommens-Mail mit Zugangslink für neue Nutzer um und verweist ausdrücklich auf Ticket #21.",
+          "accepted": true
+        }
+      }
+    },
+    "550": {
+      "titleHash": "461fc4cb",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-04T04:36:06.525Z",
+      "pairs": {
+        "21": {
+          "sicherheit": 0.9,
+          "begruendung": "Behebt Fehler beim zeitgesteuerten Versand der Willkommens-Mail, die im Staging-Test aufgefallen sind.",
+          "accepted": true
+        },
+        "23": {
+          "sicherheit": 0.75,
+          "begruendung": "Teilt die E-Mail-Einstellungen in eigene Reiter auf, darunter getrennte Reiter für Absender und Wochen-Digest.",
+          "accepted": true
+        }
+      }
+    },
+    "553": {
+      "titleHash": "e307e385",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-04T04:36:06.525Z",
+      "pairs": {}
     }
   },
   "issuesKey": "a7395c16835e"

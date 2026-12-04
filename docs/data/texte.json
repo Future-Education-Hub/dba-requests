@@ -1756,5 +1756,80 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-12-03T04:43:57.025Z",
     "pr": 545
+  },
+  "6af67b142126c152f3fe": {
+    "text": "Legt die Grundlage, damit jede Organisation pro Gruppe festlegen kann, ob und wann Willkommens-Mails mit zeitlich begrenztem Zugangslink verschickt werden.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:39.363Z",
+    "slug": "welcome-mail",
+    "phase": 1
+  },
+  "006b95a957ff73062ee4": {
+    "text": "Zuständige legen je Personengruppe fest, wann die Willkommens-Mail rausgeht, und sehen pro Person, ob sie geplant, zurückgehalten oder schon zugestellt ist.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:42.821Z",
+    "slug": "welcome-mail",
+    "phase": 2
+  },
+  "8756a6f508a1224a4dbe": {
+    "text": "Neue Teilnehmende und Mitarbeitende erhalten automatisch oder auf Knopfdruck eine Willkommens-Mail mit ihrem Benutzernamen und einem persönlichen Link zum Zugang.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:43.938Z",
+    "slug": "welcome-mail",
+    "phase": 3
+  },
+  "4eb0a8796e1f2682662f": {
+    "text": "Ab jetzt verschickt das System die Willkommens-Mails zuverlässig an jede Person einzeln, mit ihrem persönlichen Zugangslink und ohne doppelte Zustellung.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:45.110Z",
+    "slug": "welcome-mail",
+    "phase": 4
+  },
+  "cd69bae02d234db584f2": {
+    "text": "Neue Personen öffnen den Link aus ihrer Willkommens-Mail, legen ihr eigenes Passwort fest und können bei abgelaufenem Link selbst einen neuen anfordern.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:46.043Z",
+    "slug": "welcome-mail",
+    "phase": 5
+  },
+  "e352a857d267dc6a438c": {
+    "text": "Beim Anlegen neuer Personen vergibt niemand mehr ein Passwort, den Zugang erhalten sie per Willkommens-Mail, die sich bei Bedarf zurückhalten lässt.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:53.628Z",
+    "slug": "welcome-mail",
+    "phase": 6
+  },
+  "041992dcdfee37fc9adf": {
+    "text": "Organisationen können nun je Gruppe festlegen, wann und mit welchem Text die Willkommens-Mail mit Zugangsdaten verschickt wird, inklusive Vorschau.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:54.566Z",
+    "slug": "welcome-mail",
+    "phase": 7
+  },
+  "45e5afd9fe67d401d11f": {
+    "text": "Im Profil von Teilnehmenden und Mitarbeitenden sieht man jetzt, ob die Willkommens-Mail verschickt wurde, und kann sie bei Bedarf sofort von Hand senden.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:57.313Z",
+    "slug": "welcome-mail",
+    "phase": 8
+  },
+  "a4d9bb062edfc42b5d55": {
+    "text": "Das Team sichert die Qualität des Vorhabens ab, damit neue Teilnehmende und Mitarbeitende ihre Willkommens-Mail zuverlässig erhalten und ihr Passwort festlegen können.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:35:58.361Z",
+    "slug": "welcome-mail",
+    "phase": 9
+  },
+  "pr:0de15e11a6b9b3eba779": {
+    "text": "Die Willkommens-Mail kommt jetzt zum richtigen Startzeitpunkt an, ihre Einstellungen sind übersichtlicher und Testmails sind im Versandverlauf klar erkennbar.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:36:08.249Z",
+    "pr": 550
+  },
+  "pr:281c0cbefa93af83e99f": {
+    "text": "Neue Teilnehmende und Mitarbeitende erhalten eine Willkommens-Mail mit persönlichem Link und legen ihr Passwort selbst fest, auf Wunsch rechtzeitig vor Kursbeginn.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-04T04:36:09.616Z",
+    "pr": 549
   }
 }
