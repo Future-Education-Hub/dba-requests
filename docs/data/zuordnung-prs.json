@@ -1,17 +1,5 @@
 {
   "prs": {
-    "451": {
-      "titleHash": "3458ced3",
-      "issuesKey": "a7395c16835e",
-      "updatedAt": "2026-11-26T04:35:54.181Z",
-      "pairs": {
-        "9": {
-          "sicherheit": 0.35,
-          "begruendung": "Behebt einen Ladefehler bei Template-basierten Dokumentationseinträgen in der TN-Akte.",
-          "accepted": false
-        }
-      }
-    },
     "452": {
       "titleHash": "e8502b20",
       "issuesKey": "a7395c16835e",
@@ -624,6 +612,12 @@
       "titleHash": "e307e385",
       "issuesKey": "a7395c16835e",
       "updatedAt": "2026-12-04T04:36:06.525Z",
+      "pairs": {}
+    },
+    "554": {
+      "titleHash": "0ad1f33f",
+      "issuesKey": "a7395c16835e",
+      "updatedAt": "2026-12-05T04:34:26.765Z",
       "pairs": {}
     }
   },
