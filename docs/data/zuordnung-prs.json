@@ -1,32 +1,5 @@
 {
   "prs": {
-    "454": {
-      "titleHash": "a1b39b99",
-      "issuesKey": "7b715cf1bc75",
-      "updatedAt": "2026-12-08T04:35:48.622Z",
-      "pairs": {
-        "6": {
-          "sicherheit": 0.4,
-          "begruendung": "Die Anwesenheit wird aus gemessenen Live-Minuten anteilig berechnet, was prozentuale Teilabwesenheiten teilweise abdeckt.",
-          "accepted": false
-        },
-        "7": {
-          "sicherheit": 0.4,
-          "begruendung": "Live-Anwesenheitserfassung je Session über Zoom deckt das Anwesenheits-Tracking für Veranstaltungen teilweise ab.",
-          "accepted": false
-        },
-        "13": {
-          "sicherheit": 0.85,
-          "begruendung": "Führt den Batch-Modus mit Kohorten, Kursplan und Anwesenheitslogik ein.",
-          "accepted": true
-        },
-        "27": {
-          "sicherheit": 0.4,
-          "begruendung": "Der Kursplan enthält Puffer-, Ausfall- und Streichungstage, was die Planung an Puffertagen teilweise abdeckt.",
-          "accepted": false
-        }
-      }
-    },
     "455": {
       "titleHash": "9573c062",
       "issuesKey": "7b715cf1bc75",
@@ -619,6 +592,36 @@
           "accepted": false
         }
       }
+    },
+    "557": {
+      "titleHash": "b7cd24cf",
+      "issuesKey": "7b715cf1bc75",
+      "updatedAt": "2026-12-09T04:41:33.853Z",
+      "pairs": {}
+    },
+    "558": {
+      "titleHash": "3493fe84",
+      "issuesKey": "7b715cf1bc75",
+      "updatedAt": "2026-12-09T04:41:33.853Z",
+      "pairs": {}
+    },
+    "559": {
+      "titleHash": "64a40b1e",
+      "issuesKey": "7b715cf1bc75",
+      "updatedAt": "2026-12-09T04:41:33.853Z",
+      "pairs": {}
+    },
+    "561": {
+      "titleHash": "9600b491",
+      "issuesKey": "7b715cf1bc75",
+      "updatedAt": "2026-12-09T04:41:33.853Z",
+      "pairs": {}
+    },
+    "562": {
+      "titleHash": "6bcc5a3f",
+      "issuesKey": "7b715cf1bc75",
+      "updatedAt": "2026-12-09T04:41:33.853Z",
+      "pairs": {}
     }
   },
   "issuesKey": "7b715cf1bc75"
