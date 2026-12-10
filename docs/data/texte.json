@@ -1831,5 +1831,144 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-12-04T04:36:09.616Z",
     "pr": 549
+  },
+  "80c97c88cb96106a3e39": {
+    "text": "Wohnorte von Interessenten werden jetzt per Postleitzahl oder Ortsname eindeutig erkannt, damit passende Stellen in der Nähe zuverlässig gefunden werden.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:41:46.109Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 1
+  },
+  "7828960594d0f362e364": {
+    "text": "Im Profil von Interessierten lassen sich jetzt die Jahre an Berufserfahrung in der Branche festhalten, damit Angebote besser zu ihrer Vorerfahrung passen.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:41:47.392Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 2
+  },
+  "e2bb89d39e8091feba6f": {
+    "text": "Im Angebot erscheinen Arbeitsform, Anstellungsart und Texte jetzt durchgehend in verständlicher Sprache statt mit internen Kürzeln, etwa Hybrid · Vollzeit.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:41:48.819Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 3
+  },
+  "8cd8241af905de60f36b": {
+    "text": "Automatisch erstellte Angebote enthalten nun sachlichere Begründungen, wichtige Kurzaussagen sind fett hervorgehoben und es erscheinen keine internen Kennungen mehr.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:41:50.566Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 4
+  },
+  "6297658cb709a3407df7": {
+    "text": "Im Verkaufsangebot erscheinen Branchenerfahrung, Arbeitsform, Anstellungsart und Seniorität der Kandidaten jetzt verständlich im Klartext, und Fettdruck wird sauber dargestellt.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:41:52.077Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 5
+  },
+  "96b597c13e8975f82ba3": {
+    "text": "Textstellen in Angeboten lassen sich jetzt in einem kleinen Editor fett hervorheben, und das erscheint auch so in der Ansicht, im PDF und im Word-Dokument.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:41:55.641Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 6
+  },
+  "51649b925beed8851436": {
+    "text": "In Angeboten der App Akademie sind ausgewählte Punkte jetzt deutlich hervorgehoben, sodass Kundinnen und Kunden die Auswahl auf einen Blick erkennen.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:41:59.265Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 7
+  },
+  "31fab4da64d25756b799": {
+    "text": "Über der Angebotsvorschau gibt es jetzt eine feststehende Leiste, mit der man das Angebot direkt herunterladen, in der Ablage speichern oder die Vorschau schließen kann.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:00.544Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 8
+  },
+  "e94c3369896e74abb1f5": {
+    "text": "Mitarbeitende können Texte, Module und Kompetenzstufen im fertigen Angebot direkt bearbeiten und speichern, ohne das Angebot neu erstellen zu müssen.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:02.052Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 9
+  },
+  "99ddb46c71d8b308b0cd": {
+    "text": "Das Team sichert die Qualität des überarbeiteten Angebots ab, damit Ortssuche, Stellenauswahl, Fettdruck und Bearbeitung im Angebot zuverlässig funktionieren.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:03.617Z",
+    "slug": "sales-offer-feedback-round",
+    "phase": 10
+  },
+  "8496cb0b4a54d5a8d36f": {
+    "text": "Schichten lassen sich künftig je Kurstag und Person erfassen, mit einer Mindestbesetzung pro Organisation oder Durchgang und nachvollziehbaren Änderungen.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:08.078Z",
+    "slug": "batch-shift-planning",
+    "phase": 1
+  },
+  "37a23a75c54aa8fcbefe": {
+    "text": "Lehrkräfte und Vertretungen können sich für Kurstage eintragen oder austragen, und Verantwortliche sehen und steuern, ob genug Personal pro Tag eingeplant ist.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:09.408Z",
+    "slug": "batch-shift-planning",
+    "phase": 2
+  },
+  "6f68bf321ceb1f6752f6": {
+    "text": "Fällt jemand aus oder entfällt ein Kurstag, werden Schichten automatisch ausgetragen und das Team erfährt rechtzeitig von fehlender Betreuung.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:11.991Z",
+    "slug": "batch-shift-planning",
+    "phase": 3
+  },
+  "37d95570cb430821f021": {
+    "text": "Im Kurs sieht man nun, wer an welchem Kurstag eingeteilt ist und wo jemand fehlt, kann sich selbst eintragen und wird vor folgenreichen Änderungen gewarnt.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:16.383Z",
+    "slug": "batch-shift-planning",
+    "phase": 4
+  },
+  "d3613681b1722a0a15d7": {
+    "text": "Bei Krank- oder Urlaubsmeldungen sehen Mitarbeitende vorab die betroffenen Schichten, und Lernende sehen auf ihrer Startseite, wer heute für sie da ist.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:17.687Z",
+    "slug": "batch-shift-planning",
+    "phase": 5
+  },
+  "2095ebda536760e2bd9d": {
+    "text": "Das Team sichert die Qualität der Schichtplanung ab, damit Eintragen, Austragen, Krankmeldungen und Besetzungshinweise im Alltag zuverlässig funktionieren.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:19.259Z",
+    "slug": "batch-shift-planning",
+    "phase": 6
+  },
+  "8e211a4132f3b525d461": {
+    "text": "In der Monatsansicht seht ihr pro Kurstag, wer eingetragen ist, was fehlt und wer vertritt, könnt euch direkt eintragen und seht nach Kontowechsel den richtigen Plan.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:20.901Z",
+    "slug": "batch-shift-planning",
+    "phase": 7
+  },
+  "9839b0920b8c4d9d86c5": {
+    "text": "Lehrkräfte können an ihrer Schicht jetzt eine Uhrzeit von–bis angeben, die im Plan und unter Heute für dich da neben dem Namen erscheint.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:22.447Z",
+    "slug": "batch-shift-planning",
+    "phase": 8
+  },
+  "dbdfb771b84653577abe": {
+    "text": "Lehrkräfte können ihre Schichtzeit jetzt auch im Monatsplan angeben, Vertretungen erscheinen direkt bei den Namen und Lernende sehen ihre Vertretung von heute.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:42:23.949Z",
+    "slug": "batch-shift-planning",
+    "phase": 9
+  },
+  "pr:276f41bac7a16d2ccab8": {
+    "text": "Lehrkräfte und Vertretungen können sich jetzt je Kurstag für die Betreuung eintragen, Lücken werden sichtbar und Lernende sehen, wer heute für sie da ist.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-10T04:43:02.150Z",
+    "pr": 564
   }
 }
