@@ -1970,5 +1970,66 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-12-10T04:43:02.150Z",
     "pr": 564
+  },
+  "6df3578d30e6e624f8d9": {
+    "text": "Lehrkräfte, Vertretungen und berechtigte Mitarbeitende können die Lektionen, Folien, PDF-Anhänge und Musterlösungen aus dem Plan ihres Kurses nun aufrufen.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:40:50.485Z",
+    "slug": "batch-plan-unit-preview",
+    "phase": 1
+  },
+  "e2c3260fb58c8e454e47": {
+    "text": "Lehrkräfte sehen die Folien einer Lektion aus dem Batch jetzt auch ohne Prüfrechte, während andere Organisationen weiterhin keinen Zugriff darauf haben.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:40:53.182Z",
+    "slug": "batch-plan-unit-preview",
+    "phase": 2
+  },
+  "18c7efef347df86c3ab1": {
+    "text": "Lehrkräfte können jede Lektion direkt im Kursplan anklicken und in einer Vorschau ansehen, inklusive Hinweis, ob Musterlösungen schon freigegeben sind.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:40:54.550Z",
+    "slug": "batch-plan-unit-preview",
+    "phase": 3
+  },
+  "c9cbe3f9849b1a45ffa4": {
+    "text": "Lehrkräfte können Foliensätze und PDF-Materialien jetzt direkt aus dem Kursplan präsentieren, auch ohne Bearbeitungsrechte, und kehren danach dorthin zurück.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:40:57.572Z",
+    "slug": "batch-plan-unit-preview",
+    "phase": 4
+  },
+  "e24de233d898beb3fb32": {
+    "text": "Bei heutigen und kommenden Terminen eines Kurses lassen sich die passenden Folien jetzt mit einem Klick direkt öffnen und präsentieren.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:41:01.359Z",
+    "slug": "batch-plan-unit-preview",
+    "phase": 5
+  },
+  "9fb10284b3f9eecbfefb": {
+    "text": "Das Team sichert die Qualität des Vorhabens ab, damit Lehrkräfte Lektionen ihres Kurses zuverlässig ansehen und mit einem Klick präsentieren können.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:41:02.690Z",
+    "slug": "batch-plan-unit-preview",
+    "phase": 6
+  },
+  "ea39cf3c6204fda437d7": {
+    "text": "Vertretungen können ihren Kurs bis zum Vertretungstag öffnen, den Plan und die Termine ansehen und Lektionen präsentieren, ohne etwas zu verändern.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:41:06.497Z",
+    "slug": "batch-plan-unit-preview",
+    "phase": 7
+  },
+  "pr:442a4bf4d9e543525d84": {
+    "text": "Lektionen und Kopien im Kursplan einer Gruppe sind jetzt besser geschützt, sodass nur berechtigte Personen deren Inhalte sehen und bearbeiten können.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:41:40.949Z",
+    "pr": 573
+  },
+  "pr:0dde35be7e67286e51e2": {
+    "text": "Lehrkräfte und Vertretungen öffnen jede Lektion jetzt direkt aus dem Kursplan als Vorschau und starten die freigegebenen Folien mit einem Klick zum Präsentieren.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-11T04:41:42.403Z",
+    "pr": 569
   }
 }
