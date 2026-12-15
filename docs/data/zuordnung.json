@@ -1,10 +1,10 @@
 {
   "pairs": {
     "sales-call-to-offer-speed#18": {
-      "sicherheit": 0.9,
-      "begruendung": "Zielt direkt auf die Verkürzung der Zeit vom Call bis zum Angebot.",
+      "sicherheit": 0.95,
+      "begruendung": "Reduziert die Zeit vom Call zum Angebot auf wenige Minuten.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "sales-offer-refinements#18": {
@@ -16,16 +16,16 @@
     },
     "curriculum-import#17": {
       "sicherheit": 0.6,
-      "begruendung": "Der Curriculum-Import mit Material ist das Werkzeug zur Migration der DBA-Kurse.",
+      "begruendung": "Der Curriculum-Import mit Material ermöglicht die Migration bestehender Kurse.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "curriculum-day-bundle#17": {
       "sicherheit": 0.5,
-      "begruendung": "Erweitert den Curriculum-Import um Tagesbündel für die Kursmigration.",
+      "begruendung": "Erweitert den Curriculum-Import um Tagesbündel für die Kursübernahme.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "curriculum-import-generation#17": {
@@ -36,17 +36,17 @@
       "accepted": false
     },
     "batch-mode#13": {
-      "sicherheit": 0.85,
-      "begruendung": "Der Batch-Modus implementiert die grundlegende Batch-Logik.",
+      "sicherheit": 0.9,
+      "begruendung": "Führt den Batch-Modus mit Plan, Sessions und Anwesenheit ein.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-mode#3": {
-      "sicherheit": 0.6,
+      "sicherheit": 0.7,
       "begruendung": "Enthält Incident-Detektoren für den Batch.",
       "firstSeen": "2026-10-06T15:45:55.284Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-mode#7": {
@@ -106,24 +106,24 @@
       "accepted": false
     },
     "stellenmarkt-betrieb#19": {
-      "sicherheit": 0.55,
-      "begruendung": "Zentralisiert den Crawler-Betrieb (Fastfill zentral, Org-Trennung) als Teil der Neuausrichtung.",
+      "sicherheit": 0.75,
+      "begruendung": "Zentralisiert Crawler-Betrieb und Org-Trennung im Stellenmarkt.",
       "firstSeen": "2026-10-07T09:17:01.832Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "job-market-overhaul#19": {
-      "sicherheit": 0.7,
-      "begruendung": "Der Stellenmarkt-Umbau deckt die geforderte Neuausrichtung des Stellenmarkts ab.",
+      "sicherheit": 0.8,
+      "begruendung": "Ist der Stellenmarkt-Umbau mit neuem Ingest und Datenmodell.",
       "firstSeen": "2026-10-07T09:17:01.832Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "fastfill-job-source#19": {
       "sicherheit": 0.5,
-      "begruendung": "Erweitert den Crawler um eine weitere Quelle als Teil der Stellenmarkt-Neuausrichtung.",
+      "begruendung": "Ergänzt den Crawler um eine zusätzliche Quelle als Teil der Neuausrichtung.",
       "firstSeen": "2026-10-07T09:19:00.967Z",
-      "lastSeen": "2026-11-13T04:35:00.904Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": false
     },
     "incident-system#3": {
@@ -148,17 +148,17 @@
       "accepted": false
     },
     "org-conversation-templates#9": {
-      "sicherheit": 0.8,
-      "begruendung": "Führt Gesprächs-Templates pro Organisation für die TN-Dokumentation ein.",
+      "sicherheit": 0.85,
+      "begruendung": "Führt Gesprächs-Templates für die TN-Dokumentation pro Org ein.",
       "firstSeen": "2026-10-13T04:49:14.597Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "org-conversation-templates#2": {
-      "sicherheit": 0.75,
-      "begruendung": "Bringt eine pro Organisation einstellbare KW-Abdeckung, also das Intervall der TN-Dokumentation.",
+      "sicherheit": 0.8,
+      "begruendung": "Macht die KW-Abdeckung der Dokumentation pro Org einstellbar.",
       "firstSeen": "2026-10-13T04:49:14.597Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "org-conversation-templates#11": {
@@ -197,17 +197,17 @@
       "accepted": false
     },
     "batch-mode-feedback#13": {
-      "sicherheit": 0.7,
-      "begruendung": "Die Feedback-Runde verfeinert die Batch-Logik.",
+      "sicherheit": 0.75,
+      "begruendung": "Feedback-Runde zur Batch-Logik.",
       "firstSeen": "2026-10-29T04:36:39.880Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-mode-feedback#3": {
-      "sicherheit": 0.5,
-      "begruendung": "Erweitert die Incident-Detektoren im Batch.",
+      "sicherheit": 0.6,
+      "begruendung": "Erweitert Incident-Detektoren im Batch-Kontext.",
       "firstSeen": "2026-10-29T04:36:39.880Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-mode-feedback#6": {
@@ -219,9 +219,9 @@
     },
     "batch-mode-feedback#4": {
       "sicherheit": 0.55,
-      "begruendung": "Die zwei Tageswerte bilden Tage mit Vorlesung und Praxisteil getrennt ab.",
+      "begruendung": "Zwei Tageswerte bilden Tage mit Vorlesung und weiterem Teil ab.",
       "firstSeen": "2026-10-29T04:36:39.880Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-mode#22": {
@@ -239,31 +239,31 @@
       "accepted": false
     },
     "attendance-excuses-rework#24": {
-      "sicherheit": 0.85,
-      "begruendung": "Enthält ausdrücklich den Schritt „Abgaben im Batch: versäumt, entschuldigt“.",
+      "sicherheit": 0.9,
+      "begruendung": "Enthält den Schritt Abgaben im Batch mit Status versäumt, entschuldigt.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "attendance-excuses-rework#8": {
-      "sicherheit": 0.85,
-      "begruendung": "Enthält eine Nachreichfrist und das Nachreichen von Nachweisen.",
+      "sicherheit": 0.9,
+      "begruendung": "Enthält Nachreichfrist und das Nachreichen von Nachweisen.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "attendance-excuses-rework#6": {
-      "sicherheit": 0.7,
-      "begruendung": "Behandelt ausdrücklich die Teilabwesenheit und die Selbstmeldung mit Uhrzeit.",
+      "sicherheit": 0.8,
+      "begruendung": "Behandelt Teilabwesenheiten mit Uhrzeit und einheitlichem Nenner.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "attendance-excuses-rework#5": {
-      "sicherheit": 0.7,
-      "begruendung": "Führt einen Nachweis-Status für Entschuldigungen ein.",
+      "sicherheit": 0.8,
+      "begruendung": "Behandelt Entschuldigungen mit Nachweis-Status.",
       "firstSeen": "2026-11-11T04:34:47.993Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "consolidated-mode#13": {
@@ -274,10 +274,10 @@
       "accepted": false
     },
     "offer-job-selection-modes#18": {
-      "sicherheit": 0.45,
-      "begruendung": "Beschleunigt die Jobauswahl im Angebot durch eine Schnellauswahl.",
+      "sicherheit": 0.5,
+      "begruendung": "Verbessert Schnelligkeit und Qualität der Jobauswahl im Angebot.",
       "firstSeen": "2026-11-13T04:35:00.904Z",
-      "lastSeen": "2026-12-11T04:40:40.537Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": false
     },
     "sales-offer-feedback-round#18": {
@@ -288,24 +288,24 @@
       "accepted": true
     },
     "automation-calendar-triggers#26": {
-      "sicherheit": 0.9,
-      "begruendung": "Das Vorhaben liefert Kalender-Trigger für Automationen mit Terminberechnung.",
+      "sicherheit": 0.92,
+      "begruendung": "Führt Kalender-Trigger mit Terminberechnung für Automationen ein.",
       "firstSeen": "2026-11-19T04:34:59.249Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-mode-feedback#7": {
-      "sicherheit": 0.4,
-      "begruendung": "Die zwei Tageswerte trennen die Anwesenheit nach Veranstaltungsart.",
+      "sicherheit": 0.45,
+      "begruendung": "Getrennte Tageswerte ermöglichen Tracking mehrerer Formate pro Tag.",
       "firstSeen": "2026-11-19T04:34:59.249Z",
-      "lastSeen": "2026-11-19T04:34:59.249Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": false
     },
     "survey-analytics#12": {
-      "sicherheit": 0.9,
-      "begruendung": "Liefert die Umfrage-Auswertung mit Batch-Vergleich und Batch-Reiter.",
+      "sicherheit": 0.92,
+      "begruendung": "Setzt die Umfrage-Auswertung mit Batch-Vergleich um.",
       "firstSeen": "2026-11-20T04:35:04.174Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "attendance-mentoring-retroactive#8": {
@@ -323,34 +323,41 @@
       "accepted": false
     },
     "batch-buffer-day-ue#27": {
-      "sicherheit": 0.95,
-      "begruendung": "Das Vorhaben behandelt genau Unterrichtseinheiten an Puffer- und Wiederholungstagen.",
+      "sicherheit": 0.97,
+      "begruendung": "Setzt Unterrichtseinheiten an Puffer- und Wiederholungstagen im Batch-Plan um.",
       "firstSeen": "2026-12-03T04:43:20.711Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "welcome-mail#21": {
-      "sicherheit": 0.95,
-      "begruendung": "Das Vorhaben setzt die Willkommens-Mail mit Zugang für neue Nutzer um.",
+      "sicherheit": 0.97,
+      "begruendung": "Setzt die Willkommens-Mail mit Zugang für neue Nutzer um.",
       "firstSeen": "2026-12-04T04:35:28.911Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-shift-planning#15": {
-      "sicherheit": 0.9,
-      "begruendung": "Das Vorhaben setzt die Schichtplanung im Batch für Tutoren um.",
+      "sicherheit": 0.95,
+      "begruendung": "Setzt die Schichtplanung im Batch um.",
       "firstSeen": "2026-12-10T04:41:36.844Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
     },
     "batch-plan-unit-preview#30": {
-      "sicherheit": 0.9,
-      "begruendung": "Setzt das Öffnen und Präsentieren von Lektionen direkt aus dem Batch-Plan für Lehrkräfte um.",
+      "sicherheit": 0.95,
+      "begruendung": "Setzt das Öffnen und die Vorschau von Lektionen direkt aus dem Batch-Plan um.",
       "firstSeen": "2026-12-11T04:40:40.537Z",
-      "lastSeen": "2026-12-12T04:39:57.069Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
       "accepted": true
+    },
+    "musterloesung#25": {
+      "sicherheit": 0.4,
+      "begruendung": "KI-erzeugte Musterlösungen im Prüf-Panel unterstützen die Korrektur von Abgaben teilweise.",
+      "firstSeen": "2026-12-15T04:42:02.252Z",
+      "lastSeen": "2026-12-15T04:42:02.252Z",
+      "accepted": false
     }
   },
-  "lastInputKey": "2d4f99946a35a4467df8",
-  "lastRun": "2026-12-12T04:39:57.069Z"
+  "lastInputKey": "3c6dba14c474a2d2b336",
+  "lastRun": "2026-12-15T04:42:02.252Z"
 }
