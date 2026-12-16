@@ -1,69 +1,63 @@
 {
   "prs": {
-    "461": {
-      "titleHash": "4274a3ab",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
-      "pairs": {}
-    },
     "465": {
       "titleHash": "cb1d241b",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "467": {
       "titleHash": "34f9642b",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {
         "17": {
           "sicherheit": 0.4,
-          "begruendung": "Blendet Platzhalter aus der Datenmigration des Altsystems aus, ein Folgefehler der Kursmigration.",
+          "begruendung": "Behebt eine Fehlanzeige der Platzhalter aus der Datenmigration des Altsystems.",
           "accepted": false
         }
       }
     },
     "468": {
       "titleHash": "8b2f81e9",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.45,
-          "begruendung": "Behebt Fehler im Angebotsprozess (Angebot ohne Call, Matrix vom Deal), die Angebotserstellung und -qualität beeinträchtigten.",
+          "sicherheit": 0.5,
+          "begruendung": "Behebt Fehler, die Angebote ohne Call unvollständig machten.",
           "accepted": true
         }
       }
     },
     "470": {
       "titleHash": "e633b1b8",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "472": {
       "titleHash": "a9d2f687",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "475": {
       "titleHash": "146157b3",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "476": {
       "titleHash": "63e6a2dd",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "479": {
       "titleHash": "bb299944",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {
         "13": {
           "sicherheit": 0.4,
@@ -74,83 +68,94 @@
     },
     "480": {
       "titleHash": "2f89ccef",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.45,
-          "begruendung": "Die neue Schnell- und Individualauswahl von Stellen im Angebots-Wizard soll Angebote schneller und passgenauer machen.",
+          "sicherheit": 0.55,
+          "begruendung": "Die Individualauswahl von Stellen verbessert die Qualität der Angebote.",
           "accepted": false
         }
       }
     },
     "481": {
       "titleHash": "a042031a",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:38.935Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "482": {
       "titleHash": "9f23ad3e",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.35,
-          "begruendung": "Eine Standard-Modulauswahl je Zertifizierung beschleunigt möglicherweise die Angebotserstellung.",
-          "accepted": false
+          "sicherheit": 0.6,
+          "begruendung": "Standard-Modulauswahl je Zertifizierung beschleunigt die Angebotserstellung.",
+          "accepted": true
         }
       }
     },
     "483": {
       "titleHash": "eaca4c3c",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "484": {
       "titleHash": "973c20a9",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
-      "pairs": {}
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
+      "pairs": {
+        "18": {
+          "sicherheit": 0.35,
+          "begruendung": "Die serverseitige Suche hilft beim Überarbeiten älterer Angebote.",
+          "accepted": false
+        }
+      }
     },
     "485": {
       "titleHash": "e449a06b",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {
         "18": {
-          "sicherheit": 0.4,
-          "begruendung": "Die Stellen-Karten im Angebot werden für mehr Qualität überarbeitet.",
+          "sicherheit": 0.5,
+          "begruendung": "Die Stellenkarten im Angebot werden gezielter und besser lesbar.",
           "accepted": true
         }
       }
     },
     "486": {
       "titleHash": "8aba1cbe",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "487": {
       "titleHash": "2b75aa2f",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {}
     },
     "488": {
       "titleHash": "e27e2088",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:31.438Z",
       "pairs": {
+        "4": {
+          "sicherheit": 0.3,
+          "begruendung": "Ändert, welche Kurstage abhängig von Pflicht-Sessions in Batch-Quoten zählen.",
+          "accepted": false
+        },
         "6": {
-          "sicherheit": 0.5,
-          "begruendung": "Teilabwesenheiten werden als Zeiträume mit Markierung erfasst, aber ohne Auswirkung auf eine Quote, also nur teilweise umgesetzt.",
+          "sicherheit": 0.55,
+          "begruendung": "Führt Teilabwesenheiten als Zeiträume mit Markierung ein, wenn auch ohne prozentuale Quote.",
           "accepted": true
         },
         "8": {
-          "sicherheit": 0.75,
-          "begruendung": "Teilnehmer können Entschuldigungen innerhalb einer Frist auch rückwirkend nachreichen.",
+          "sicherheit": 0.85,
+          "begruendung": "Teilnehmer können Entschuldigungen innerhalb einer Frist auch rückwirkend melden.",
           "accepted": true
         },
         "24": {
@@ -162,38 +167,38 @@
     },
     "490": {
       "titleHash": "010fbacd",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "491": {
       "titleHash": "1ffd80a5",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "492": {
       "titleHash": "ee3e6922",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "495": {
       "titleHash": "244aab0b",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "496": {
       "titleHash": "4e2de23d",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "497": {
       "titleHash": "18e3d15c",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {
         "18": {
           "sicherheit": 0.3,
@@ -204,236 +209,236 @@
     },
     "498": {
       "titleHash": "aa615348",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "499": {
       "titleHash": "d77e680c",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "500": {
       "titleHash": "14aaf2f4",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "503": {
       "titleHash": "937fe724",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "504": {
       "titleHash": "ac41653e",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "505": {
       "titleHash": "7fc01c52",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "506": {
       "titleHash": "4eb43be1",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {
         "26": {
-          "sicherheit": 0.97,
-          "begruendung": "Kalender-Trigger nach Wochentag, Tag im Monat und Uhrzeit für Automationen, ausdrücklich als Anlass dba-requests#26 genannt.",
+          "sicherheit": 0.95,
+          "begruendung": "Kalender-Trigger für Automationen (Tag im Monat, Wochentag, Uhrzeit) setzen dba-requests#26 um, das ausdrücklich genannt wird.",
           "accepted": true
         }
       }
     },
     "508": {
       "titleHash": "5ba2aaae",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "509": {
       "titleHash": "3eb5b3f5",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "510": {
       "titleHash": "bc02068f",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {
         "12": {
           "sicherheit": 0.95,
-          "begruendung": "Die Umfrage-Auswertung bringt einen Vergleich nach Batch und verweist ausdrücklich auf dba-requests#12.",
+          "begruendung": "Die Umfrage-Auswertung mit Batch-Vergleich verweist ausdrücklich auf dba-requests#12.",
           "accepted": true
         }
       }
     },
     "511": {
       "titleHash": "07b9601c",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "512": {
       "titleHash": "00b8a318",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:32.568Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "513": {
       "titleHash": "12131abe",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "514": {
       "titleHash": "8a4e4831",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "515": {
       "titleHash": "8329212c",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "516": {
       "titleHash": "ff8f3525",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "517": {
       "titleHash": "1e3b5057",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "518": {
       "titleHash": "4a4f3a7b",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "521": {
       "titleHash": "7f1d3b23",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:20.046Z",
       "pairs": {}
     },
     "524": {
       "titleHash": "bb4b322b",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "525": {
       "titleHash": "48ccddae",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "526": {
       "titleHash": "b4f1cc7a",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {
         "17": {
-          "sicherheit": 0.75,
-          "begruendung": "Der PR behebt die Modulzuordnung beim Import des DBA-Curriculums in die Zertifizierung und dient damit direkt der DBA-Kursmigration.",
+          "sicherheit": 0.6,
+          "begruendung": "Der PR behebt den Import des DBA-Curriculums in die Zertifizierung, was zur Kursmigration gehört.",
           "accepted": true
         }
       }
     },
     "527": {
       "titleHash": "6947a0a6",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "528": {
       "titleHash": "f0c85550",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "532": {
       "titleHash": "8b2b4e4c",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "533": {
       "titleHash": "3843bab3",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "534": {
       "titleHash": "ac380ab5",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "535": {
       "titleHash": "c1b68ad9",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "536": {
       "titleHash": "2ac5ab65",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "537": {
       "titleHash": "dd02d553",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "538": {
       "titleHash": "28bfe2da",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "539": {
       "titleHash": "bef45d3a",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "540": {
       "titleHash": "9ea936f6",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "541": {
       "titleHash": "149435e2",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "542": {
       "titleHash": "e72e1c97",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "543": {
       "titleHash": "c624d2a5",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {
         "13": {
           "sicherheit": 0.35,
@@ -444,38 +449,38 @@
     },
     "544": {
       "titleHash": "d661bfe6",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:25.651Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "545": {
       "titleHash": "08c1ce5f",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {
         "27": {
           "sicherheit": 0.97,
-          "begruendung": "Setzt Unterrichtseinheiten an Puffer- und Wiederholungstagen um und nennt dba-requests#27 als Quelle.",
+          "begruendung": "Der PR setzt Unterrichtseinheiten an Puffer- und Wiederholungstagen um und nennt dba-requests#27 als Quelle.",
           "accepted": true
         }
       }
     },
     "546": {
       "titleHash": "b8b98bf4",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {
         "13": {
-          "sicherheit": 0.45,
-          "begruendung": "Korrigiert die Batch-Logik, damit Nachrücker und Mitglieder mit kürzerer Bewilligung ihre eigenen Daten behalten.",
+          "sicherheit": 0.4,
+          "begruendung": "Der PR behebt einen Fehler in der Batch-Logik, durch den Nachrücker und Mitglieder mit kürzerer Bewilligung ihre Einschreibungsdaten verloren.",
           "accepted": true
         }
       }
     },
     "547": {
       "titleHash": "019af106",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {
         "12": {
           "sicherheit": 0.35,
@@ -486,55 +491,55 @@
     },
     "548": {
       "titleHash": "e649c7f8",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "549": {
       "titleHash": "6e43eea1",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {
         "21": {
-          "sicherheit": 0.95,
-          "begruendung": "Führt die Willkommens-Mail mit Zugangslink für neue Nutzer ein und nennt Ticket #21.",
+          "sicherheit": 0.97,
+          "begruendung": "Der PR führt die Willkommens-Mail mit Zugangslink für neue Nutzer ein und verweist ausdrücklich auf Ticket #21.",
           "accepted": true
         }
       }
     },
     "550": {
       "titleHash": "461fc4cb",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {
         "21": {
-          "sicherheit": 0.85,
-          "begruendung": "Behebt Fehler aus dem Staging-Test der Willkommens-Mail.",
+          "sicherheit": 0.9,
+          "begruendung": "Der PR behebt Fehler, die beim Staging-Test der Willkommens-Mail gefunden wurden.",
           "accepted": true
         },
         "23": {
-          "sicherheit": 0.6,
-          "begruendung": "Teilt die E-Mail-Versand-Einstellungen in getrennte Reiter, darunter einen eigenen für den Wochen-Digest.",
+          "sicherheit": 0.75,
+          "begruendung": "Der PR teilt die E-Mail-Versand-Einstellungen in getrennte Reiter auf, darunter Absender und Wochen-Digest.",
           "accepted": true
         }
       }
     },
     "553": {
       "titleHash": "e307e385",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:14.547Z",
       "pairs": {}
     },
     "554": {
       "titleHash": "0ad1f33f",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "556": {
       "titleHash": "87a547e4",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {
         "13": {
           "sicherheit": 0.4,
@@ -545,92 +550,92 @@
     },
     "557": {
       "titleHash": "b7cd24cf",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "558": {
       "titleHash": "3493fe84",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "559": {
       "titleHash": "64a40b1e",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "561": {
       "titleHash": "9600b491",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "562": {
       "titleHash": "6bcc5a3f",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "563": {
       "titleHash": "79504f64",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "564": {
       "titleHash": "0f6ac9da",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {
         "15": {
           "sicherheit": 0.8,
-          "begruendung": "Führt eine Schichtplanung für Lehrkräfte und Vertretungen je Kurstag im Batch ein.",
+          "begruendung": "Die Schichtplanung im Batch lässt Lehrkräfte und Vertretungen sich je Kurstag eintragen und setzt damit die Schichtplanung für Tutoren um.",
           "accepted": true
         }
       }
     },
     "565": {
       "titleHash": "4c387c78",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "566": {
       "titleHash": "808af3c0",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "567": {
       "titleHash": "5190b75f",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "568": {
       "titleHash": "a6083866",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "569": {
       "titleHash": "6f281ee1",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {
         "30": {
           "sicherheit": 0.97,
-          "begruendung": "Setzt die direkte Lektionsvorschau und Präsentation aus dem Batch-Plan um und nennt dba-requests#30 als Quelle.",
+          "begruendung": "Der PR nennt dba-requests#30 als Quelle: Lehrkräfte öffnen Lektionen direkt aus dem Batch-Plan als Vorschau und zum Präsentieren.",
           "accepted": true
         }
       }
     },
     "570": {
       "titleHash": "1a9c9d62",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {
         "30": {
           "sicherheit": 0.4,
@@ -641,64 +646,70 @@
     },
     "571": {
       "titleHash": "ae81e435",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "572": {
       "titleHash": "705a2d1f",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "573": {
       "titleHash": "c539e734",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-11T04:41:17.805Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {
         "30": {
-          "sicherheit": 0.75,
-          "begruendung": "Härtet die mit #569 eingeführte Lektionsvorschau aus dem Batch-Plan für Lehrkräfte.",
+          "sicherheit": 0.6,
+          "begruendung": "Er härtet die Unit-Bezüge der mit #569 eingeführten Lektionsvorschau aus dem Batch-Plan ab.",
           "accepted": true
         }
       }
     },
     "574": {
       "titleHash": "11002a73",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-12T04:40:09.317Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "575": {
       "titleHash": "8936c9a2",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-12T04:40:09.317Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "576": {
       "titleHash": "838d5101",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-12T04:40:09.317Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "577": {
       "titleHash": "f2be4558",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-12T04:40:09.317Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "578": {
       "titleHash": "6eb6ec22",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-12T04:40:09.317Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     },
     "580": {
       "titleHash": "5079029a",
-      "issuesKey": "09f9491ee701",
-      "updatedAt": "2026-12-15T04:42:14.686Z",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
+      "pairs": {}
+    },
+    "581": {
+      "titleHash": "3f670631",
+      "issuesKey": "10368cdd64b0",
+      "updatedAt": "2026-12-16T04:35:04.995Z",
       "pairs": {}
     }
   },
-  "issuesKey": "09f9491ee701"
+  "issuesKey": "10368cdd64b0"
 }
