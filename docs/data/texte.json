@@ -2031,5 +2031,11 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-12-11T04:41:42.403Z",
     "pr": 569
+  },
+  "pr:21c3f89e28811280c0d3": {
+    "text": "In der Teilnehmerakte sehen Mitarbeitende jetzt klar, wenn jemand nur teilweise anwesend war, wie hoch der Live-Anteil war und wie der Tag gewertet wird.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-17T04:35:35.290Z",
+    "pr": 587
   }
 }

@@ -1,23 +1,5 @@
 {
   "prs": {
-    "465": {
-      "titleHash": "cb1d241b",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
-    "467": {
-      "titleHash": "34f9642b",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "17": {
-          "sicherheit": 0.4,
-          "begruendung": "Behebt fehlerhafte Anzeige von Platzhaltern aus der Datenmigration des Altsystems.",
-          "accepted": false
-        }
-      }
-    },
     "468": {
       "titleHash": "8b2f81e9",
       "issuesKey": "b266a618bcc1",
@@ -29,18 +11,6 @@
           "accepted": true
         }
       }
-    },
-    "470": {
-      "titleHash": "e633b1b8",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
-    "472": {
-      "titleHash": "a9d2f687",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
     },
     "475": {
       "titleHash": "146157b3",
@@ -715,6 +685,30 @@
       "issuesKey": "b266a618bcc1",
       "updatedAt": "2026-12-16T12:21:45.046Z",
       "pairs": {}
+    },
+    "585": {
+      "titleHash": "2130e2ab",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-17T04:35:32.885Z",
+      "pairs": {}
+    },
+    "586": {
+      "titleHash": "768fc4f1",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-17T04:35:32.885Z",
+      "pairs": {}
+    },
+    "587": {
+      "titleHash": "01057bf0",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-17T04:35:32.885Z",
+      "pairs": {
+        "6": {
+          "sicherheit": 0.6,
+          "begruendung": "Der PR korrigiert die Anzeige teilweiser Anwesenheit samt prozentualem Live-Anteil in der Akte und betrifft damit die prozentuale Erfassung von Teilabwesenheiten.",
+          "accepted": true
+        }
+      }
     }
   },
   "issuesKey": "b266a618bcc1"
