@@ -2037,5 +2037,11 @@
     "model": "claude-opus-5-5",
     "createdAt": "2026-12-17T04:35:35.290Z",
     "pr": 587
+  },
+  "pr:f23c533ed9c9c1eaf8c4": {
+    "text": "Teilnehmende können ihre eigenen Abgaben nicht mehr ohne Prüfung als bestanden markieren, sodass jede Bewertung wieder sicher über Mentorinnen und Mentoren läuft.",
+    "model": "claude-opus-5-5",
+    "createdAt": "2026-12-19T04:34:34.723Z",
+    "pr": 590
   }
 }

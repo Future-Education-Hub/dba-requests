@@ -1,29 +1,5 @@
 {
   "prs": {
-    "468": {
-      "titleHash": "8b2f81e9",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.5,
-          "begruendung": "Behebt Fehler in der Angebotserstellung (Kompetenzmatrix, KI-Texte ohne Call).",
-          "accepted": true
-        }
-      }
-    },
-    "475": {
-      "titleHash": "146157b3",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
-    "476": {
-      "titleHash": "63e6a2dd",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
     "479": {
       "titleHash": "bb299944",
       "issuesKey": "b266a618bcc1",
@@ -709,6 +685,42 @@
           "accepted": true
         }
       }
+    },
+    "588": {
+      "titleHash": "d4c1de4c",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-19T04:34:32.960Z",
+      "pairs": {}
+    },
+    "589": {
+      "titleHash": "ed752f61",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-19T04:34:32.960Z",
+      "pairs": {
+        "35": {
+          "sicherheit": 0.35,
+          "begruendung": "Behebt einen beim Verifizieren von #35 gefundenen Fehler im Versionsvergleich von Beispiellösungen an Teilaufgaben; der Bezug zu #35 ist nur mittelbar.",
+          "accepted": false
+        }
+      }
+    },
+    "590": {
+      "titleHash": "6f15b4fb",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-19T04:34:32.960Z",
+      "pairs": {
+        "35": {
+          "sicherheit": 0.6,
+          "begruendung": "Schließt Sicherheitslücken bei der Abgabe-Freigabe, die beim Security-Review der Umsetzung von Ticket #35 gefunden wurden und die Abgabelogik direkt betreffen.",
+          "accepted": true
+        }
+      }
+    },
+    "591": {
+      "titleHash": "2fd9b148",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-19T04:34:32.960Z",
+      "pairs": {}
     }
   },
   "issuesKey": "b266a618bcc1"
