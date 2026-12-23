@@ -1,89 +1,5 @@
 {
   "prs": {
-    "479": {
-      "titleHash": "bb299944",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "13": {
-          "sicherheit": 0.4,
-          "begruendung": "Der konsolidierte Modus bildet Selbstlerner als simulierte Batches mit Kohorten und Kursplan ab und berührt damit die Batch-Logik.",
-          "accepted": false
-        }
-      }
-    },
-    "480": {
-      "titleHash": "2f89ccef",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.55,
-          "begruendung": "Individuelle Jobauswahl erhöht die Qualität der Angebote.",
-          "accepted": false
-        }
-      }
-    },
-    "481": {
-      "titleHash": "a042031a",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
-    "482": {
-      "titleHash": "9f23ad3e",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.6,
-          "begruendung": "Standard-Modulauswahl je Zertifizierung verkürzt die Angebotserstellung.",
-          "accepted": true
-        }
-      }
-    },
-    "483": {
-      "titleHash": "eaca4c3c",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
-    "484": {
-      "titleHash": "973c20a9",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.45,
-          "begruendung": "Server-seitige Suche unterstützt das optimierte Neuversenden älterer Angebote.",
-          "accepted": false
-        }
-      }
-    },
-    "485": {
-      "titleHash": "e449a06b",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.6,
-          "begruendung": "Verbessert die Qualität der Stellen-Karten im Angebotsdokument.",
-          "accepted": true
-        }
-      }
-    },
-    "486": {
-      "titleHash": "8aba1cbe",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
-    "487": {
-      "titleHash": "2b75aa2f",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {}
-    },
     "488": {
       "titleHash": "e27e2088",
       "issuesKey": "b266a618bcc1",
@@ -720,6 +636,30 @@
       "titleHash": "2fd9b148",
       "issuesKey": "b266a618bcc1",
       "updatedAt": "2026-12-19T04:34:32.960Z",
+      "pairs": {}
+    },
+    "593": {
+      "titleHash": "8ac85e11",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-23T04:34:57.567Z",
+      "pairs": {}
+    },
+    "594": {
+      "titleHash": "523991e8",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-23T04:34:57.567Z",
+      "pairs": {
+        "18": {
+          "sicherheit": 0.5,
+          "begruendung": "Der Fix sorgt dafür, dass Angebote die vollständigen Gesprächsanalysen aus Teil-Calls berücksichtigen, was die von #18 geforderte Angebotsqualität verbessert.",
+          "accepted": false
+        }
+      }
+    },
+    "595": {
+      "titleHash": "eff39b18",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-23T04:34:57.567Z",
       "pairs": {}
     }
   },
