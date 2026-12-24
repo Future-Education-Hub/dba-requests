@@ -1,32 +1,5 @@
 {
   "prs": {
-    "488": {
-      "titleHash": "e27e2088",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:13.346Z",
-      "pairs": {
-        "4": {
-          "sicherheit": 0.3,
-          "begruendung": "Ändert, welche Kurstage abhängig von Pflicht-Sessions in Batch-Quoten zählen.",
-          "accepted": false
-        },
-        "6": {
-          "sicherheit": 0.6,
-          "begruendung": "Führt Teilabwesenheiten als Zeiträume mit Markierung ein, teilweise Umsetzung der Teilabwesenheits-Anforderung.",
-          "accepted": true
-        },
-        "8": {
-          "sicherheit": 0.85,
-          "begruendung": "Teilnehmer können Entschuldigungen innerhalb einer Frist rückwirkend nachreichen.",
-          "accepted": true
-        },
-        "24": {
-          "sicherheit": 0.9,
-          "begruendung": "Versäumte Abgaben an entschuldigten Tagen werden im Batch getrennt als „versäumt, entschuldigt“ geführt.",
-          "accepted": true
-        }
-      }
-    },
     "490": {
       "titleHash": "010fbacd",
       "issuesKey": "b266a618bcc1",
@@ -660,6 +633,18 @@
       "titleHash": "eff39b18",
       "issuesKey": "b266a618bcc1",
       "updatedAt": "2026-12-23T04:34:57.567Z",
+      "pairs": {}
+    },
+    "598": {
+      "titleHash": "e7d381be",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-24T04:34:54.372Z",
+      "pairs": {}
+    },
+    "599": {
+      "titleHash": "5462ecdf",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-24T04:34:54.372Z",
       "pairs": {}
     }
   },
