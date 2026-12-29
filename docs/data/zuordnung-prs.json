@@ -1,35 +1,5 @@
 {
   "prs": {
-    "497": {
-      "titleHash": "18e3d15c",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {
-        "18": {
-          "sicherheit": 0.3,
-          "begruendung": "Feedback-Runde zu Qualitätsverbesserungen am Angebot, allerdings primär für die App Akademie.",
-          "accepted": false
-        }
-      }
-    },
-    "498": {
-      "titleHash": "aa615348",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
-    "499": {
-      "titleHash": "d77e680c",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
-    "500": {
-      "titleHash": "14aaf2f4",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
     "503": {
       "titleHash": "937fe724",
       "issuesKey": "b266a618bcc1",
@@ -627,6 +597,12 @@
       "titleHash": "b7e48771",
       "issuesKey": "b266a618bcc1",
       "updatedAt": "2026-12-25T04:34:42.334Z",
+      "pairs": {}
+    },
+    "609": {
+      "titleHash": "4666e7e4",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-29T04:46:26.459Z",
       "pairs": {}
     }
   },
