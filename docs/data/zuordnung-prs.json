@@ -1,47 +1,5 @@
 {
   "prs": {
-    "503": {
-      "titleHash": "937fe724",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
-    "504": {
-      "titleHash": "ac41653e",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
-    "505": {
-      "titleHash": "7fc01c52",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
-    "506": {
-      "titleHash": "4eb43be1",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {
-        "26": {
-          "sicherheit": 0.95,
-          "begruendung": "Die Kalender-Trigger für Umfrage-Automationen (Wochentag, Tag im Monat, Uhrzeit) setzen dba-requests#26 um.",
-          "accepted": true
-        }
-      }
-    },
-    "508": {
-      "titleHash": "5ba2aaae",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
-    "509": {
-      "titleHash": "3eb5b3f5",
-      "issuesKey": "b266a618bcc1",
-      "updatedAt": "2026-12-16T12:22:00.595Z",
-      "pairs": {}
-    },
     "510": {
       "titleHash": "bc02068f",
       "issuesKey": "b266a618bcc1",
@@ -603,6 +561,12 @@
       "titleHash": "4666e7e4",
       "issuesKey": "b266a618bcc1",
       "updatedAt": "2026-12-29T04:46:26.459Z",
+      "pairs": {}
+    },
+    "610": {
+      "titleHash": "52be15d2",
+      "issuesKey": "b266a618bcc1",
+      "updatedAt": "2026-12-31T04:35:02.055Z",
       "pairs": {}
     }
   },
